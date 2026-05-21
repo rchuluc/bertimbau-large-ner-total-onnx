@@ -1,0 +1,11 @@
+models/
+raw/
+node_modules/
+.venv/
+.venv-convert/
+transformers.js/
+__pycache__/
+*.pyc
+.DS_Store
+results/*.json
+upload/
